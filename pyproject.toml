@@ -31,7 +31,7 @@ classifiers = [
 
 # hard-fixing all of llama-index subdependencies because they can break at any time
 dependencies = [
-  "llama-index==0.10.19",
+  "llama-index==0.13.0",
   "llama-index-agent-openai==0.1.5",
   "llama-index-cli==0.1.9",
   "llama-index-core==0.10.19",
